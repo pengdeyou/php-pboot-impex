@@ -1,5 +1,5 @@
 {
-    "name": "phpboot/impex",
+    "name": "pengdeyou/phpboot-impex",
     "description": "PHP 家族的 导入导出统一抽象：表头映射、类型转换、必填校验、错误行收集、CSV 导出与脱敏（对齐家族 IMPEX-BEHAVIOR 规范 K01~K20）",
     "type": "library",
     "license": "Apache-2.0",
